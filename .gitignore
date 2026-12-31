@@ -1,0 +1,4 @@
+*.vbs
+*.bat
+bin/
+obj/
